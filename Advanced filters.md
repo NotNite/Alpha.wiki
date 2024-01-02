@@ -2,7 +2,7 @@ Alpha allows you to write advanced filters for what you need to find. This featu
 
 ## Searching for sheets
 
-Right click the search bar to choose between searching via filter or searching via text. When searching via text, every column and row of every sheet will be checked against the input string. This will take a long time.
+Right click the search bar to choose between searching via sheet name or searching via text. When searching via text, every column and row of every sheet will be checked against the input string. This will take a long time.
 
 ![](https://namazu.photos/i/kptt3n84.png)
 
